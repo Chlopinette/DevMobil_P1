@@ -1,0 +1,72 @@
+:root {
+  --bg-page: #fdf6e7;
+  --surface: #ffffff;
+  --ink: #3b1c26;
+  --accent: #df4c74;
+  --accent-strong: #c42b34;
+  --btn-bg: #fff8fa;
+  --btn-border: #df4c74;
+}
+
+body.dark-mode {
+  --bg-page: #18141c;
+  --surface: #211c26;
+  --ink: #f1e3cf;
+  --accent: #c7a56b;
+  --accent-strong: #f1e3cf;
+  --btn-bg: #681f35;
+  --btn-border: #c7a56b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-page);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  border: 1.5px solid var(--btn-border);
+  border-radius: 8px;
+  background-color: var(--btn-bg);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.06);
+}
+
+#scene {
+  display: block;
+  background-color: var(--surface);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+  touch-action: none;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--accent-strong);
+}
